@@ -27,6 +27,12 @@ proto board
 # RESULTS/ GATHERED DATA
 
       https://github.com/nick-rydz/BAE-SPRING19.git
+# Lab Questions
+Q1: Yes the Fluke DMM was able to correctly measure resistance in the correct resistance tolerance and both DMM's agreed with each other during the experiment.
+Q2: Although the fluke DMM was not able to accurately measure the smallest capacitance the BK precision DCM and the DMM were able to agree with the values that were measured.
+Q3:The Oscilloscope was proven to be the most accurate for measures the needed values. However in our case the Fluke DMM and generic DMM did not match up with the Oscilloscope. 
+# Conclusion
+In conclusion throughout the study we can see that the devices and machines that are precise in measurements are the dedicated machines that we use to measure needed values. 
 
       
 
