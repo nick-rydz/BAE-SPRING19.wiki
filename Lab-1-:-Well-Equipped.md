@@ -26,7 +26,8 @@ proto board
 - use the DMM and generic DMM to measure the output of voltage from the proto baord.
 # RESULTS/ GATHERED DATA
 
-        BAE-SPRING19/Screen Shot 2019-01-24 at 12.21.01 AM.png
+      https://github.com/nick-rydz/BAE-SPRING19.git
+
       
 
 
