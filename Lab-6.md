@@ -32,4 +32,4 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
  ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/4th%20pic.large)
 11. Next we needed to determine how long it would take the robot to travel 10 tiles on the floor (10 feet)
 12. Next in order to get the robot to turn on command we needed to slow down one of the wheels on the robot depending on if we wanted to the robot to turn left or right. We are able to do this by adjusting the PWM.
-  
+  ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/5th%20pic.large)
