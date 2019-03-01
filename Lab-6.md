@@ -42,3 +42,8 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 14. Now we want to modify the code so that when the robot drives 5ft and then runs over a black piece of tape it will come to a stop. 
 
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/7th%20pic.large)
+
+# Results
+
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/8th%20pic.large)
+Above is the data we have gathered from the fluke multimeter regarding the light sensors and voltage.
