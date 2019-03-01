@@ -52,3 +52,9 @@ Above is the data we have gathered from the fluke multimeter regarding the light
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/3rd%20pic.large)
 
 Above are the results of how long it took the robot to travel 5 and 10 ft
+
+# Conclusion
+Some problems that we encountered in our procedures were the code. We were having some trouble with the phrasing of the code at first. Another is our batteries that supplied power to the entire operation were very low at first and needed to be changed. And when the robot was driving some of the wires became disconnected. 
+
+Problems aside, this lab was able to demonstrate the functionality of the the Arduino and H bride. It was also able to show us how we can use them to read data and then supply a command to our robot to make it preform different maneuvers and commands. 
+
