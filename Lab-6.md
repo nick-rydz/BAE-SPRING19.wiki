@@ -27,4 +27,4 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 8. Build a code on the Arduino software that will read and output the voltage from each sensor. Repeat steps 1-6
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/code.large)
 9. Slightly modify this code in order to read X if the sensor is over the black tape and O if it is not
-
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/2nd%20pic.large)
