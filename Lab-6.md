@@ -37,3 +37,4 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 
 13. Now we need the robot to travel 10ft forward and then travel 10ft backwards. Using the time we recorded that told us how long it took the robot to go 10ft we can set a delay in the code and then switch the low and high setting in the code to reverse direction. 
 
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/5th%20pic.large)
