@@ -30,3 +30,6 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/2nd%20pic.large)
 10. Next we needed to create a code for the Arduino that is able to move the robot at a controlled speed of low, medium and high. In order to do this we needed to adjust the PWM setting of each of the two motors on the robot. For the high speed we set the PWM to 255, which is the max PWM. Medium we set to 200 and low was set to 125. 
  ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/4th%20pic.large)
+11. Next we needed to determine how long it would take the robot to travel 10 tiles on the floor (10 feet)
+12. Next in order to get the robot to turn on command we needed to slow down one of the wheels on the robot depending on if we wanted to the robot to turn left or right. We are able to do this by adjusting the PWM.
+  
