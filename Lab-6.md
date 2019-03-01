@@ -49,3 +49,6 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 
 Above is the data we have gathered from the fluke multimeter regarding the light sensors and voltage.
 
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/3rd%20pic.large)
+
+Above are the results of how long it took the robot to travel 5 and 10 ft
