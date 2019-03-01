@@ -2,17 +2,17 @@
 In this lab we gained a greater understanding of actuators and red boards. Also we learned how an h bridge and Arduino can be paired together. By using light two light sensors we were able to control a small motorized car and give it simple directions (left/right turn, speed, etc).   
 
 # Materials / Equipment 
-Red bot
-Arduino board and software
+-Red bot
+-Arduino board and software
 
 # Assembly
-Assemble red bot with Arduino and h bridge. 
-Connect all wires in corresponding places, make sure to keep wires out of the way of the wheels
-Connect Arduino to computer 
+-Assemble red bot with Arduino and h bridge. 
+-Connect all wires in corresponding places, make sure to keep wires out of the way of the wheels
+-Connect Arduino to computer 
 
 # Equipment used in testing
-Fluke multimeter
-tape
-flashlight
-stopwatch
+-Fluke multimeter
+-tape
+-flashlight
+-stopwatch
   
