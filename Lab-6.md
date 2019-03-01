@@ -29,4 +29,4 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 9. Slightly modify this code in order to read X if the sensor is over the black tape and O if it is not
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/2nd%20pic.large)
 10. Next we needed to create a code for the Arduino that is able to move the robot at a controlled speed of low, medium and high. In order to do this we needed to adjust the PWM setting of each of the two motors on the robot. For the high speed we set the PWM to 255, which is the max PWM. Medium we set to 200 and low was set to 125. 
- 
+ ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/3rd%20pic.large)
