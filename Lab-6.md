@@ -3,7 +3,7 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 
 # Materials / Equipment 
 * -Red bot
-* -Arduino board and software
+* -Arduino board and software# 
 
 # Assembly
 * -Assemble red bot with Arduino and h bridge. 
@@ -18,4 +18,12 @@ In this lab we gained a greater understanding of actuators and red boards. Also 
 
 # Procedures
 1. Place red bot on the black table top
-2. fgdfg
+2. Use the multimeter and place the black lead on the GRND sensor, place the red on output voltage. record voltage
+3. Cover the sensor with hand record voltage 
+4. Shine flashlight on sensor, record voltage
+5. Put the red bot on the white tile, record voltage
+6. Place the sensor on the red bot over the black tape on the floor
+7. Repeat steps 1-6 for right sensor
+8. Build a code on the Arduino software that will read and output the voltage from each sensor. Repeat steps 1-6
+9.
+
