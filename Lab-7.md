@@ -16,4 +16,5 @@ In this lab our end goal was to be able to have our robot navigate a U shaped ta
 
 5. Next we wanted the robot to continue straight until it came to a black line. Then we needed it to stop and complete a 180 degree turn.
 
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Lab%207%20-%202.large)
 
