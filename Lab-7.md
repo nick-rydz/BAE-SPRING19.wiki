@@ -18,3 +18,18 @@ In this lab our end goal was to be able to have our robot navigate a U shaped ta
 
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Lab%207%20-%202.large)
 
+# Equipment used for testing
+
+* Floor
+* Black tape
+
+# Procedures for Testing 
+
+* Upload code to RedBot
+* Place RedBot on black U shaped tape
+
+# Data
+
+* As expected the RedBot was able to follow the tape on the floor and complete all maneuvers that it was programmed to do
+
+# Discussion 
