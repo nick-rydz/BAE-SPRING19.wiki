@@ -1,0 +1,14 @@
+# Summary
+In this lab our end goal was to be able to have our robot navigate a U shaped tape line on the floor and be able to turn 180 degrees at the end of each side of the U. Along with a few turns in in the middle. In order to do this we used line detecting sensors and collected readings from them based on if the sensor was over the tape or not. Once we were able to determine of a range for the values collected we could simple use and "if" statement in order to control the actuators. 
+
+# Materials
+* Arduino Software
+* Laptop
+* Redbot
+
+# Procedure for Assembly
+1. Correctly Wire RedBot
+2. Connect the RedBot to the Arduino
+3. Connect both to Laptop
+4. Take the code from the previous lab that enabled the RedBot to move in a straight line and  adjust it so that the RedBot is able to follow a simple black line on the floor.
+
