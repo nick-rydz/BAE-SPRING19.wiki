@@ -27,3 +27,9 @@ The purpose of this lab is to control currents using transistors and switches. T
 
 ## Circuit 5
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/C5.jpg)
+
+# Testing Equipment 
+* Arduino Software
+* Fluke multimeter
+
+
