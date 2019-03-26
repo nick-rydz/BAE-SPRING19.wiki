@@ -87,4 +87,5 @@ How does the gain and saturation voltage vary between the circuit configurations
 
 - Because the fan motor is requiring more power the gain is greater in circuit 5 and the saturation voltage is lower in circuit 5 than the other circuits.
 
-# 
+# Conclusion
+Some problems that we encountered during out set up and testing were making sure the wires were in the right places and if we had completed the circuit how the schematic wanted us to. Also double checking our code to make sure the syntax and order of things were correct. After we worked though all of those errors and obstacles we were able to observe the uses and capabilities of transistors and transistor switches. We learned that they can be paired well with micro controllers which will help our team greatly in our final projects. 
