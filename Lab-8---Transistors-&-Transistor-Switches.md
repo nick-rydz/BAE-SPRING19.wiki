@@ -64,3 +64,27 @@ Circuit 4
 
 Circuit 5
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.50%20PM.png)
+
+# Discussion Questions
+
+3d.Discussion  Question:  How  does  the  current through the button compare between circuits 1 and 2?
+
+-When the switch is on the current through 1 is 0.001A and for circuit 2 it is 0.00006A or .06 Ma. If the switch is off the current through both should be zero. In our case it was not exactly zero but very close.
+
+3e. Discussion  Question:  What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?
+
+- For circuit 2 the voltage drop that was measured across the transistor in the circuit was 0.23V. This voltage is idael.
+
+5a. Discussion  Question:  What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+
+- When the motor is on the voltage drop across the transistor is 0.576V. 
+
+5b. Discussion Question: How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
+- In circuit 2 about 0.0014A is passing through the led, in circuit 4 0.05A is passing through the fan motor. The motor in this case draws more current than the LED.
+
+How does the gain and saturation voltage vary between the circuit configurations?
+
+- Because the fan motor is requiring more power the gain is greater in circuit 5 and the saturation voltage is lower in circuit 5 than the other circuits.
+
+# 
