@@ -44,4 +44,23 @@ The purpose of this lab is to control currents using transistors and switches. T
 ![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.31.26%20PM.png)  
 
 
+# Results / Data collected
 
+Resistor values
+
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.17%20PM.png)
+
+Circuit 1
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.23%20PM.png)
+
+Circuit 2
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.30%20PM.png)
+
+Circuit 3
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.37%20PM.png)
+
+Circuit 4
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.45%20PM.png)
+
+Circuit 5
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.36.50%20PM.png)
