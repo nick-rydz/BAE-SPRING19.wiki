@@ -32,4 +32,16 @@ The purpose of this lab is to control currents using transistors and switches. T
 * Arduino Software
 * Fluke multimeter
 
+# Procedures
+1. For circuits 1-4 record voltages at spots indicated in schematics.
+2. use these values to calculate the voltage drop.
+3. On circuit 5 record voltages at indicated positions in the circuit.
+4. Record 4 midpoint values for circuit 5 and use these to calculate the voltage drop
+5. Create Arduino code for the fan motor that turns the fan off for 10 seconds, then have the code ramp up the fan for 30secs, then go to full speed for 10 seconds, and then ramp back down for 30 secs and repeat in a continuous loop. 
+
+*code below*
+
+![](https://github.com/nick-rydz/BAE-SPRING19/blob/master/Screen%20Shot%202019-03-25%20at%2010.31.26%20PM.png)  
+
+
 
